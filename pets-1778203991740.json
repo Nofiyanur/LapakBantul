@@ -1,0 +1,20 @@
+[
+  {
+    "color": "white",
+    "type": "cat",
+    "size": "small",
+    "name": "White"
+  },
+  {
+    "color": "brown",
+    "type": "cockatiel",
+    "size": "small",
+    "name": "Kiko"
+  },
+  {
+    "color": "akita",
+    "type": "dog",
+    "size": "small",
+    "name": "Bolt"
+  }
+]
